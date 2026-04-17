@@ -1,0 +1,14 @@
+worker/node_modules/
+worker/.dev.vars
+.DS_Store
+build/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.vscode/
+*.egg-info/
+dist/
+.wrangler/
+.kiro/
+.claude/

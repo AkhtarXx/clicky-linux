@@ -1,0 +1,14 @@
+requests>=2.31.0
+mss>=9.0.1
+PySide6>=6.7.0
+pynput>=1.7.7
+sounddevice>=0.4.7
+websocket-client>=1.8.0
+Pillow>=10.4.0
+evdev>=1.7.1
+openwakeword>=0.4.0
+webrtcvad>=2.0.10
+
+# Optional: persistent memory via MemPalace (semantic search + knowledge graph)
+# pip install mempalace
+# mempalace init ~/clicky-palace

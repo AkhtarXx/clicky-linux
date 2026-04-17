@@ -1,0 +1,10 @@
+name = "clicky-proxy"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[vars]
+POLLY_VOICE_ID = "Joanna"
+POLLY_ENGINE = "neural"
+ELEVENLABS_VOICE_ID = "your-elevenlabs-voice-id"
+AWS_REGION = "us-east-1"
+BEDROCK_MODEL_ID = "global.anthropic.claude-sonnet-4-6"
